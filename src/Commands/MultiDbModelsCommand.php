@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace SwitchNetwork\MultiDbModels\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class MultiDbModelsCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'multi-db-models';
 
     public $description = 'My command';
 
