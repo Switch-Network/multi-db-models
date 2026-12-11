@@ -12,19 +12,21 @@
         {
             "name": "RicardoSwitchNetwork",
             "email": "ricardo.prudon@switchnetwork.nl",
-            "role": "Developer"
+            "role": "Lead Developer"
         }
     ],
     "require": {
-        "php": "^8.4",
-        "spatie/laravel-package-tools": "^1.16",
-        "illuminate/contracts": "^11.0||^12.0||^13.0"
+        "php": "^8.3",
+        "illuminate/contracts": "^12.0||^13.0",
+        "illuminate/database": "^12.0||^13.0",
+        "illuminate/support": "^12.0||^13.0",
+        "spatie/laravel-package-tools": "^1.16"
     },
     "require-dev": {
         "laravel/pint": "^1.14",
         "nunomaduro/collision": "^8.8",
         "larastan/larastan": "^3.0",
-        "orchestra/testbench": "^11.0.0||^10.0.0||^9.0.0",
+        "orchestra/testbench": "^11.0.0||^10.0.0",
         "pestphp/pest": "^4.0",
         "pestphp/pest-plugin-arch": "^4.0",
         "pestphp/pest-plugin-laravel": "^4.0",
@@ -34,8 +36,7 @@
     },
     "autoload": {
         "psr-4": {
-            "SwitchNetwork\\MultiDbModels\\": "src/",
-            "SwitchNetwork\\MultiDbModels\\Database\\Factories\\": "database/factories/"
+            "SwitchNetwork\\MultiDbModels\\": "src/"
         }
     },
     "autoload-dev": {
